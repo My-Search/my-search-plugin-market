@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T15:47:39.278Z",
+  "generatedAt": "2026-12-01T15:53:42.311Z",
   "baseUrl": "https://github.com/My-Search/my-search-plugin-market/releases/download",
   "plugins": [
     {
@@ -488,6 +488,42 @@
       "updatedAt": "2026-12-01T13:46:57.156Z"
     },
     {
+      "id": "com.zhuangjie.lan-remote",
+      "name": "局域网远控",
+      "version": "1.0.1",
+      "apiVersion": 1,
+      "author": "zhuangjie",
+      "description": "同一局域网内的远程桌面：控制码 + 固定/临时密码、端到端加密、历史设备一键重连、在线状态与安全日志",
+      "categories": [
+        "tools",
+        "system"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.1/com.zhuangjie.lan-remote.mspp",
+      "sha256": "1be4771471559cb5235334c085c47485e0c7c7af574db97f75f18c2bcccce23b",
+      "size": 22545556,
+      "permissions": [
+        "ui.inlay",
+        "ui.window",
+        "ui.notify",
+        "backend.spawn"
+      ],
+      "minAppVersion": "7.10.3",
+      "homepage": "https://github.com/My-Search/my-search-desktop/tree/master/plugins/com.zhuangjie.lan-remote",
+      "repository": "https://github.com/My-Search/my-search-desktop/tree/master/plugins/com.zhuangjie.lan-remote",
+      "changelog": "1.0.1：修复目标机未安装 Node 时后台无法启动（后台已编译为包内独立的 ms-remote-backend.exe，不再依赖系统 Node）；主面板改用宿主 --surface/--card/--chip 主题 token，深色主题不再出现白底；修正主面板与会话窗口 Logo 的相对路径。1.0.0：首个版本。",
+      "icon": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.1/icon.svg",
+      "tags": [
+        "远程控制",
+        "局域网",
+        "远控",
+        "桌面",
+        "加密"
+      ],
+      "official": false,
+      "publishedAt": "2026-12-01T15:00:41.409Z",
+      "updatedAt": "2026-12-01T15:53:37.529Z"
+    },
+    {
       "id": "com.my-search.mayelite",
       "name": "MayeLite 快速启动",
       "version": "1.1.0",
@@ -519,7 +555,7 @@
   "integrity": {
     "algorithm": "ed25519",
     "keyId": "market-2026-01",
-    "signature": "bf00c71175ba8d3b91a1e1f89a110a210e4a428bab3acdce9975cc0c0b78100e362409defbfc5819135289d4bb23874ab79270b23b3865379978d989ffc2c807",
-    "signedAt": "2026-12-01T15:47:39.284Z"
+    "signature": "9631e36ffd55dd615d3d53979ed7fa60d551f119d1c20c3f3111ba5155690546f6d68909e017c9cc9563bf54bcb124fe20408d8b1a358784569dcae6523ddc07",
+    "signedAt": "2026-12-01T15:53:42.317Z"
   }
 }
