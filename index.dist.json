@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T14:51:55.241Z",
+  "generatedAt": "2026-12-01T14:57:12.356Z",
   "baseUrl": "https://github.com/My-Search/my-search-plugin-market/releases/download",
   "plugins": [
     {
@@ -520,8 +520,8 @@
         "加密"
       ],
       "official": false,
-      "publishedAt": "2026-12-01T14:05:00.000Z",
-      "updatedAt": "2026-12-01T14:05:00.000Z"
+      "publishedAt": "2026-12-01T14:55:37.301Z",
+      "updatedAt": "2026-12-01T14:55:37.301Z"
     },
     {
       "id": "com.my-search.mayelite",
@@ -555,7 +555,7 @@
   "integrity": {
     "algorithm": "ed25519",
     "keyId": "market-2026-01",
-    "signature": "c90a6ec8bec01b00ea563391ce233d3e60e6af7ba26c2781bf26990e4f79ac47585e1155a9e9b3976f97109c39d30ca86b719a1bfed797ad6eb63df170113d01",
-    "signedAt": "2026-12-01T14:51:55.245Z"
+    "signature": "1953c2a9209c94ab4dacbc4cd2fe3cbe1c8b42e052d4ba10af6a5f347cc0beaaa0176d4611c35ef4292de5e673f65bb7ed4bd4b3cbda72d71a12fb8acb2c8a0b",
+    "signedAt": "2026-12-01T14:57:12.360Z"
   }
 }
