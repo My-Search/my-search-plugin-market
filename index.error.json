@@ -1,5 +1,11 @@
 {
-  "generatedAt": "2026-12-01T15:00:44.948Z",
-  "official-repo": [],
+  "generatedAt": "2026-12-01T15:47:39.284Z",
+  "official-repo": [
+    {
+      "path": "official-plugins/com.zhuangjie.lan-remote",
+      "reason": "插件内文件过大: node.exe（86993808 字节）",
+      "official": false
+    }
+  ],
   "three-parties": []
 }

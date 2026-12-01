@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T15:00:44.939Z",
+  "generatedAt": "2026-12-01T15:47:39.278Z",
   "baseUrl": "https://github.com/My-Search/my-search-plugin-market/releases/download",
   "plugins": [
     {
@@ -488,42 +488,6 @@
       "updatedAt": "2026-12-01T13:46:57.156Z"
     },
     {
-      "id": "com.zhuangjie.lan-remote",
-      "name": "局域网远控",
-      "version": "1.0.0",
-      "apiVersion": 1,
-      "author": "zhuangjie",
-      "description": "同一局域网内的远程桌面：控制码 + 固定/临时密码、端到端加密、历史设备一键重连、在线状态与安全日志",
-      "categories": [
-        "tools",
-        "system"
-      ],
-      "downloadUrl": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.0/com.zhuangjie.lan-remote.mspp",
-      "sha256": "51bccd4c1d8c9788e0c072c55d2c0ef8e24ac6a81ea6fc9b5da9362731e72511",
-      "size": 224175,
-      "permissions": [
-        "ui.inlay",
-        "ui.window",
-        "ui.notify",
-        "backend.spawn"
-      ],
-      "minAppVersion": "7.10.3",
-      "homepage": "https://github.com/My-Search/my-search-desktop/tree/master/plugins/com.zhuangjie.lan-remote",
-      "repository": "https://github.com/My-Search/my-search-desktop/tree/master/plugins/com.zhuangjie.lan-remote",
-      "changelog": "1.0.0：首个版本。UDP 自动发现 + TCP 控制通道；控制码（9 位 Luhn）与固定/临时密码（默认 30 分钟轮换）；Ed25519 身份签名 + X25519 会话密钥 + AES-256-GCM；Rust 辅助进程负责 WGC 抓屏、SendInput 键鼠与 DPAPI 凭据保护；左侧导航 + 右侧工作区主面板与沉浸式远控窗口；MJPEG 被 WebView 拦截时自动切 JSON-RPC 兼容画面通道。",
-      "icon": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.0/icon.svg",
-      "tags": [
-        "远程控制",
-        "局域网",
-        "远控",
-        "桌面",
-        "加密"
-      ],
-      "official": false,
-      "publishedAt": "2026-12-01T15:00:41.409Z",
-      "updatedAt": "2026-12-01T15:00:41.409Z"
-    },
-    {
       "id": "com.my-search.mayelite",
       "name": "MayeLite 快速启动",
       "version": "1.1.0",
@@ -555,7 +519,7 @@
   "integrity": {
     "algorithm": "ed25519",
     "keyId": "market-2026-01",
-    "signature": "312e4c8114a1bbfb8a555fa57ba99b9c099026f914297c3db32f5ed62fed83a0b8b2349baabd8a5b290633aa0ca4fef30ecbc609ea913cc7b8a9346675ec1302",
-    "signedAt": "2026-12-01T15:00:44.948Z"
+    "signature": "bf00c71175ba8d3b91a1e1f89a110a210e4a428bab3acdce9975cc0c0b78100e362409defbfc5819135289d4bb23874ab79270b23b3865379978d989ffc2c807",
+    "signedAt": "2026-12-01T15:47:39.284Z"
   }
 }
