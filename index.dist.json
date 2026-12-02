@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T01:06:10.106Z",
+  "generatedAt": "2026-12-02T01:41:28.827Z",
   "baseUrl": "https://github.com/My-Search/my-search-plugin-market/releases/download",
   "plugins": [
     {
@@ -490,7 +490,7 @@
     {
       "id": "com.zhuangjie.lan-remote",
       "name": "局域网远控",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "apiVersion": 1,
       "author": "zhuangjie",
       "description": "同一局域网内的远程桌面：控制码 + 固定/临时密码、端到端加密、历史设备一键重连、在线状态与安全日志",
@@ -498,9 +498,9 @@
         "tools",
         "system"
       ],
-      "downloadUrl": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.2/com.zhuangjie.lan-remote.mspp",
-      "sha256": "707289d966ee1e82fc20e32e8d61cb66f8ef189577c46d6ae352a9ac4075fc8f",
-      "size": 22546162,
+      "downloadUrl": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.3/com.zhuangjie.lan-remote.mspp",
+      "sha256": "4017d2af9f7b085b372fd7318aa295960926c950c16cdd17efc637b1e3a1e786",
+      "size": 22624187,
       "permissions": [
         "ui.inlay",
         "ui.window",
@@ -510,8 +510,8 @@
       "minAppVersion": "7.10.3",
       "homepage": "https://github.com/My-Search/my-search-desktop/tree/master/plugins/com.zhuangjie.lan-remote",
       "repository": "https://github.com/My-Search/my-search-desktop/tree/master/plugins/com.zhuangjie.lan-remote",
-      "changelog": "1.0.2：Logo 改为内联 SVG，修复宿主把 detailView 的 HTML 插入主窗口后相对图片路径失效导致的图裂。1.0.1：后台编译为独立 exe，修复目标机未装 Node 时无法启动；主面板适配宿主深色/浅色主题 token；修正 Logo 路径。1.0.0：首个版本。",
-      "icon": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.2/icon.svg",
+      "changelog": "1.0.3：远控默认提升到 1600×900 / quality 80 / 30fps，抓屏缩放并行化并把 JPEG 编码移到独立线程（实测约 28-30fps）；前端状态轮询降到 12 秒并做差异渲染，避免重复重排；Logo 放大并去掉内层渐变底，改为白色图标；关闭后台静默自动更新，改为提示后手动更新，避免 22MB 包后台解压造成卡顿。1.0.2：Logo 内联 SVG 修复图裂。1.0.1：后台独立 exe、主题 token 修复。1.0.0：首个版本。",
+      "icon": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.3/icon.svg",
       "tags": [
         "远程控制",
         "局域网",
@@ -521,7 +521,7 @@
       ],
       "official": false,
       "publishedAt": "2026-12-01T15:00:41.409Z",
-      "updatedAt": "2026-12-02T01:04:35.099Z"
+      "updatedAt": "2026-12-02T01:41:26.362Z"
     },
     {
       "id": "com.my-search.mayelite",
@@ -555,7 +555,7 @@
   "integrity": {
     "algorithm": "ed25519",
     "keyId": "market-2026-01",
-    "signature": "be855e4f618a0a997473e5f15d9ce76f133b85cf2651cc0bb178c3f3a897c1621cec2ea422c958ac0c67f58696984433397ca8b9f287c0be9205ab82a6439406",
-    "signedAt": "2026-12-02T01:06:10.112Z"
+    "signature": "bcd434e80c411150a603f0d8d4e7364114c973c3029cc42d0fb026a75d87256b9b1416bd44b015a8506c7acaa488edaa745c3710ecac5dd7f3f9cd1be50a7109",
+    "signedAt": "2026-12-02T01:41:28.832Z"
   }
 }
