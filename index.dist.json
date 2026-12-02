@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T03:08:22.333Z",
+  "generatedAt": "2026-12-02T04:01:48.388Z",
   "baseUrl": "https://github.com/My-Search/my-search-plugin-market/releases/download",
   "plugins": [
     {
@@ -490,7 +490,7 @@
     {
       "id": "com.zhuangjie.lan-remote",
       "name": "局域网远控",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "apiVersion": 1,
       "author": "zhuangjie",
       "description": "同一局域网内的远程桌面：控制码 + 固定/临时密码、端到端加密、历史设备一键重连、在线状态与安全日志",
@@ -498,9 +498,9 @@
         "tools",
         "system"
       ],
-      "downloadUrl": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.5/com.zhuangjie.lan-remote.mspp",
-      "sha256": "04a4ad7f7d4f702e84be6cf226f4cf9d56744c5b4df69d8651401b61b204bbfb",
-      "size": 22640069,
+      "downloadUrl": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.6/com.zhuangjie.lan-remote.mspp",
+      "sha256": "8bd06f2841e1c25d6a37ecf7af8fbbfa59ea92a17ff491a6c6c500d7102fcad5",
+      "size": 22640200,
       "permissions": [
         "ui.inlay",
         "ui.window",
@@ -510,8 +510,8 @@
       "minAppVersion": "7.10.3",
       "homepage": "https://github.com/My-Search/my-search-desktop/tree/master/plugins/com.zhuangjie.lan-remote",
       "repository": "https://github.com/My-Search/my-search-desktop/tree/master/plugins/com.zhuangjie.lan-remote",
-      "changelog": "1.0.5：修复远控画面严重卡顿。抓屏端 WGC 在 GPU 侧缩放到 1600×900，不再每帧回读整张 2560×1440；只编码变化区域，静止/打字/鼠标移动每帧仅数 KB，30fps 不再占满局域网；会话窗口改为 canvas + createImageBitmap 后台解码并增量绘制；每 2 秒补整帧校正，兼容通道保留。",
-      "icon": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.5/icon.svg",
+      "changelog": "1.0.6：继续修远控流畅度。解除抓屏/服务端写死的 30fps 上限到 60fps；WGC 帧池从 2 帧加到 4 帧，避免处理单帧期间新帧被丢弃（实测整链路 30fps→45fps）；整帧 keyframe 从每 30 帧/5 秒改为按需触发 + 10 秒兜底，新查看器接入和链路丢帧后排空即补整帧；静止画面不再空转占 CPU。",
+      "icon": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.6/icon.svg",
       "tags": [
         "远程控制",
         "局域网",
@@ -521,7 +521,7 @@
       ],
       "official": false,
       "publishedAt": "2026-12-01T15:00:41.409Z",
-      "updatedAt": "2026-12-02T03:08:20.391Z"
+      "updatedAt": "2026-12-02T04:01:46.176Z"
     },
     {
       "id": "com.my-search.mayelite",
@@ -555,7 +555,7 @@
   "integrity": {
     "algorithm": "ed25519",
     "keyId": "market-2026-01",
-    "signature": "5519c8b684668f3f85999cb0f5dd32ba035c0872a1a4b2bcb2ca9b6d595898cb064bc6b65f6d3f421e4644ec27c0755a4dc58916a0b2aaf855666fe68202b701",
-    "signedAt": "2026-12-02T03:08:22.338Z"
+    "signature": "ecd32930a9d9e18e15ef6a60d96551d7082b3df45257c9234efc2bb391a2bf53279057cb2d56644763b17fecdf2ac5d210b4ede733bf7e23b630a49b84508d01",
+    "signedAt": "2026-12-02T04:01:48.392Z"
   }
 }
