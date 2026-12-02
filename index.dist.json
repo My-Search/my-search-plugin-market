@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T04:04:43.032Z",
+  "generatedAt": "2026-12-02T04:08:09.642Z",
   "baseUrl": "https://github.com/My-Search/my-search-plugin-market/releases/download",
   "plugins": [
     {
@@ -499,7 +499,7 @@
         "system"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.6/com.zhuangjie.lan-remote.mspp",
-      "sha256": "8bd06f2841e1c25d6a37ecf7af8fbbfa59ea92a17ff491a6c6c500d7102fcad5",
+      "sha256": "1cd3c467355b8c6ab0fd6782a6a35ab34faa941d690d62f4d5adb5897022505d",
       "size": 22640200,
       "permissions": [
         "ui.inlay",
@@ -555,7 +555,7 @@
   "integrity": {
     "algorithm": "ed25519",
     "keyId": "market-2026-01",
-    "signature": "0888cd34487f95d27d7d48054d7e50e90bb552ffefa3ab87304fd1074d853ffb67fea9819d74c1cc29ff079066c0830d8134b741b37dd4c81a74169c4d00fd0e",
-    "signedAt": "2026-12-02T04:04:43.039Z"
+    "signature": "fcf1d60df183d15c97396b0805e97f7cecad0d85f05a5d93bdf29c65f89839a65aa675ead84c754a534afe83fa18ea85e14d5c9e20e54231babbfa57e6b9e000",
+    "signedAt": "2026-12-02T04:08:09.647Z"
   }
 }
