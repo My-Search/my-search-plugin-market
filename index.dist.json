@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T15:53:42.311Z",
+  "generatedAt": "2026-12-02T01:04:36.701Z",
   "baseUrl": "https://github.com/My-Search/my-search-plugin-market/releases/download",
   "plugins": [
     {
@@ -490,7 +490,7 @@
     {
       "id": "com.zhuangjie.lan-remote",
       "name": "局域网远控",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "apiVersion": 1,
       "author": "zhuangjie",
       "description": "同一局域网内的远程桌面：控制码 + 固定/临时密码、端到端加密、历史设备一键重连、在线状态与安全日志",
@@ -498,9 +498,9 @@
         "tools",
         "system"
       ],
-      "downloadUrl": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.1/com.zhuangjie.lan-remote.mspp",
-      "sha256": "1be4771471559cb5235334c085c47485e0c7c7af574db97f75f18c2bcccce23b",
-      "size": 22545556,
+      "downloadUrl": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.2/com.zhuangjie.lan-remote.mspp",
+      "sha256": "707289d966ee1e82fc20e32e8d61cb66f8ef189577c46d6ae352a9ac4075fc8f",
+      "size": 22546162,
       "permissions": [
         "ui.inlay",
         "ui.window",
@@ -510,8 +510,8 @@
       "minAppVersion": "7.10.3",
       "homepage": "https://github.com/My-Search/my-search-desktop/tree/master/plugins/com.zhuangjie.lan-remote",
       "repository": "https://github.com/My-Search/my-search-desktop/tree/master/plugins/com.zhuangjie.lan-remote",
-      "changelog": "1.0.1：修复目标机未安装 Node 时后台无法启动（后台已编译为包内独立的 ms-remote-backend.exe，不再依赖系统 Node）；主面板改用宿主 --surface/--card/--chip 主题 token，深色主题不再出现白底；修正主面板与会话窗口 Logo 的相对路径。1.0.0：首个版本。",
-      "icon": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.1/icon.svg",
+      "changelog": "1.0.2：Logo 改为内联 SVG，修复宿主把 detailView 的 HTML 插入主窗口后相对图片路径失效导致的图裂。1.0.1：后台编译为独立 exe，修复目标机未装 Node 时无法启动；主面板适配宿主深色/浅色主题 token；修正 Logo 路径。1.0.0：首个版本。",
+      "icon": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.2/icon.svg",
       "tags": [
         "远程控制",
         "局域网",
@@ -521,7 +521,7 @@
       ],
       "official": false,
       "publishedAt": "2026-12-01T15:00:41.409Z",
-      "updatedAt": "2026-12-01T15:53:37.529Z"
+      "updatedAt": "2026-12-02T01:04:35.099Z"
     },
     {
       "id": "com.my-search.mayelite",
@@ -555,7 +555,7 @@
   "integrity": {
     "algorithm": "ed25519",
     "keyId": "market-2026-01",
-    "signature": "9631e36ffd55dd615d3d53979ed7fa60d551f119d1c20c3f3111ba5155690546f6d68909e017c9cc9563bf54bcb124fe20408d8b1a358784569dcae6523ddc07",
-    "signedAt": "2026-12-01T15:53:42.317Z"
+    "signature": "dc323469157d5c0092e8316640bd110fa9b6b2ecbf7b78c85f44549512e084dc85cd2ee217241cbf8610b49670411dde9b78babdd347bbfdffa5cbe26cf89a00",
+    "signedAt": "2026-12-02T01:04:36.705Z"
   }
 }
