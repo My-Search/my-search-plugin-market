@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T12:12:12.862Z",
+  "generatedAt": "2026-12-02T13:32:14.732Z",
   "baseUrl": "https://github.com/My-Search/my-search-plugin-market/releases/download",
   "plugins": [
     {
@@ -490,7 +490,7 @@
     {
       "id": "com.zhuangjie.lan-remote",
       "name": "局域网远控",
-      "version": "1.0.14",
+      "version": "1.0.15",
       "apiVersion": 1,
       "author": "zhuangjie",
       "description": "同一局域网内的远程桌面：控制码 + 固定/临时密码、端到端加密、历史设备一键重连、在线状态与安全日志",
@@ -498,9 +498,9 @@
         "tools",
         "system"
       ],
-      "downloadUrl": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.14/com.zhuangjie.lan-remote.mspp",
-      "sha256": "e75f6b0f1c592c06f4ee145bbbba7cb2c24503b1d9475c47ec45658311973d8e",
-      "size": 22681340,
+      "downloadUrl": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.15/com.zhuangjie.lan-remote.mspp",
+      "sha256": "c6cb3ea3be4b2d92417c5a33767a99dcc7597089a0501d6d4cde5d03e2e4be74",
+      "size": 22707555,
       "permissions": [
         "ui.inlay",
         "ui.window",
@@ -510,8 +510,8 @@
       "minAppVersion": "7.10.3",
       "homepage": "https://github.com/My-Search/my-search-desktop/tree/master/plugins/com.zhuangjie.lan-remote",
       "repository": "https://github.com/My-Search/my-search-desktop/tree/master/plugins/com.zhuangjie.lan-remote",
-      "changelog": "1.0.14：远控会话新增独立光标层：被控端不再把系统光标绘入视频帧，查看端按本地鼠标位置实时绘制指针，指针移动不再受 JPEG 帧率限制；抓屏优先选择真正驱动主显示器的显卡适配器，避免 ToDesk/Oray 等虚拟显示器驱动导致 GPU 缩放失效；旧版查看器或旧版被控端自动回退到原来的画面内光标。1.0.13：新增独立帧率选择（30/45/60fps，默认 60），可在连接前、会话中、被控设置里切换；画质档位只控制分辨率与 JPEG 质量，帧率不再绑死在画质档位上。1.0.12：远控会话窗口支持“键盘接管”：进入会话自动用低级键盘钩子把本机键盘按键全部转发到被控端，不再输入到本机；点击顶部“键盘接管中/键盘本地”可随时释放或接管，窗口失焦、断开、退出时自动停止并补发抬键，避免粘键。",
-      "icon": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.14/icon.svg",
+      "changelog": "1.0.15：插件详情页与会话标题栏的 Logo 铺满圆角底板；远控会话新增“屏幕”选择，可枚举远端物理显示器并实时切换到任意一块屏，画面、键鼠坐标随之映射到对应显示器（支持副屏负坐标和混合 DPI 虚拟桌面）。1.0.14：远控会话新增独立光标层：被控端不再把系统光标绘入视频帧，查看端按本地鼠标位置实时绘制指针，指针移动不再受 JPEG 帧率限制；抓屏优先选择真正驱动主显示器的显卡适配器，避免 ToDesk/Oray 等虚拟显示器驱动导致 GPU 缩放失效；旧版查看器或旧版被控端自动回退到原来的画面内光标。1.0.13：新增独立帧率选择（30/45/60fps，默认 60），可在连接前、会话中、被控设置里切换；画质档位只控制分辨率与 JPEG 质量，帧率不再绑死在画质档位上。",
+      "icon": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.15/icon.svg",
       "tags": [
         "远程控制",
         "局域网",
@@ -521,7 +521,7 @@
       ],
       "official": false,
       "publishedAt": "2026-12-01T15:00:41.409Z",
-      "updatedAt": "2026-12-02T12:02:45.696Z"
+      "updatedAt": "2026-12-02T13:32:12.209Z"
     },
     {
       "id": "com.my-search.mayelite",
@@ -555,7 +555,7 @@
   "integrity": {
     "algorithm": "ed25519",
     "keyId": "market-2026-01",
-    "signature": "bce050ae0646dfe517786848152522f819c6c348508dbbc440bec1465603b99881221632516b35f5942a14d14bf0e3d3cfa3ed826ae7430dac102ec0d09ee008",
-    "signedAt": "2026-12-02T12:12:12.867Z"
+    "signature": "0e929803c77b5b4403dcab26f574faa3aa003ad67cb08b26ab2ccdf3a7b00581d7cd73d10e9bb087eedfd0ed1e48a8fe6d0836256e5d49e1f2f7cc7f8391af00",
+    "signedAt": "2026-12-02T13:32:14.740Z"
   }
 }
