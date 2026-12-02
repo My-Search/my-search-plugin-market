@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T09:33:00.160Z",
+  "generatedAt": "2026-12-02T10:22:42.627Z",
   "baseUrl": "https://github.com/My-Search/my-search-plugin-market/releases/download",
   "plugins": [
     {
@@ -490,7 +490,7 @@
     {
       "id": "com.zhuangjie.lan-remote",
       "name": "局域网远控",
-      "version": "1.0.12",
+      "version": "1.0.13",
       "apiVersion": 1,
       "author": "zhuangjie",
       "description": "同一局域网内的远程桌面：控制码 + 固定/临时密码、端到端加密、历史设备一键重连、在线状态与安全日志",
@@ -498,9 +498,9 @@
         "tools",
         "system"
       ],
-      "downloadUrl": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.12/com.zhuangjie.lan-remote.mspp",
-      "sha256": "543c088f6eac84ad815c79b73b94e1a63cd2c45508bdac5e32c983ae4ac55227",
-      "size": 22675040,
+      "downloadUrl": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.13/com.zhuangjie.lan-remote.mspp",
+      "sha256": "6fdb16d9569ae2dfb150a97642228152990056d93cd2eed52a2c0ddb9ffc8c69",
+      "size": 22677430,
       "permissions": [
         "ui.inlay",
         "ui.window",
@@ -510,8 +510,8 @@
       "minAppVersion": "7.10.3",
       "homepage": "https://github.com/My-Search/my-search-desktop/tree/master/plugins/com.zhuangjie.lan-remote",
       "repository": "https://github.com/My-Search/my-search-desktop/tree/master/plugins/com.zhuangjie.lan-remote",
-      "changelog": "1.0.12：远控会话窗口支持“键盘接管”：进入会话自动用低级键盘钩子把本机键盘按键全部转发到被控端，不再输入到本机；点击顶部“键盘接管中/键盘本地”可随时释放或接管，窗口失焦、断开、退出时自动停止并补发抬键，避免粘键。1.0.11：新增画质选择：流畅（1280/q70）、高清（1600/q85）、原画（原生分辨率/q92），可在连接前和会话中切换；原画不缩放，直接使用被控端显示器原生分辨率；大屏或网络较弱时建议选流畅。",
-      "icon": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.12/icon.svg",
+      "changelog": "1.0.13：新增独立帧率选择（30/45/60fps，默认 60），可在连接前、会话中、被控设置里切换；画质档位只控制分辨率与 JPEG 质量，帧率不再绑死在画质档位上。1.0.12：远控会话窗口支持“键盘接管”：进入会话自动用低级键盘钩子把本机键盘按键全部转发到被控端，不再输入到本机；点击顶部“键盘接管中/键盘本地”可随时释放或接管，窗口失焦、断开、退出时自动停止并补发抬键，避免粘键。1.0.11：新增画质选择：流畅（1280/q70）、高清（1600/q85）、原画（原生分辨率/q92）。",
+      "icon": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.13/icon.svg",
       "tags": [
         "远程控制",
         "局域网",
@@ -521,7 +521,7 @@
       ],
       "official": false,
       "publishedAt": "2026-12-01T15:00:41.409Z",
-      "updatedAt": "2026-12-02T09:32:58.102Z"
+      "updatedAt": "2026-12-02T10:22:40.679Z"
     },
     {
       "id": "com.my-search.mayelite",
@@ -555,7 +555,7 @@
   "integrity": {
     "algorithm": "ed25519",
     "keyId": "market-2026-01",
-    "signature": "3098b7ee232c5345cd733fb23e34b5d5fb8237625c4cdf7f94b8dc508a5cdb0db83cde023ce725d7dc2ed9198de7250857b07aed9fb3a0889dc5496887e19906",
-    "signedAt": "2026-12-02T09:33:00.180Z"
+    "signature": "6d634987e87b57ce4762b4671aa72107912c5e6be1d7f5294a2f55f7d8f8e318026ee26c6ac6527494813cba63df193e8c94ee70b792ce3cb20dbbaade69ca0f",
+    "signedAt": "2026-12-02T10:22:42.631Z"
   }
 }
