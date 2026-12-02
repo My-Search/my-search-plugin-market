@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T04:21:47.365Z",
+  "generatedAt": "2026-12-02T05:58:11.800Z",
   "baseUrl": "https://github.com/My-Search/my-search-plugin-market/releases/download",
   "plugins": [
     {
@@ -490,7 +490,7 @@
     {
       "id": "com.zhuangjie.lan-remote",
       "name": "局域网远控",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "apiVersion": 1,
       "author": "zhuangjie",
       "description": "同一局域网内的远程桌面：控制码 + 固定/临时密码、端到端加密、历史设备一键重连、在线状态与安全日志",
@@ -498,9 +498,9 @@
         "tools",
         "system"
       ],
-      "downloadUrl": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.6/com.zhuangjie.lan-remote.mspp",
-      "sha256": "1cd3c467355b8c6ab0fd6782a6a35ab34faa941d690d62f4d5adb5897022505d",
-      "size": 22640200,
+      "downloadUrl": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.7/com.zhuangjie.lan-remote.mspp",
+      "sha256": "2c231dc5238a6038fea9bb51782d843227900e94042477af7118c15aaf799c06",
+      "size": 22637620,
       "permissions": [
         "ui.inlay",
         "ui.window",
@@ -510,8 +510,8 @@
       "minAppVersion": "7.10.3",
       "homepage": "https://github.com/My-Search/my-search-desktop/tree/master/plugins/com.zhuangjie.lan-remote",
       "repository": "https://github.com/My-Search/my-search-desktop/tree/master/plugins/com.zhuangjie.lan-remote",
-      "changelog": "1.0.6：继续修远控流畅度。解除抓屏/服务端写死的 30fps 上限到 60fps；WGC 帧池从 2 帧加到 4 帧，避免处理单帧期间新帧被丢弃（实测整链路 30fps→45fps）；整帧 keyframe 从每 30 帧/5 秒改为按需触发 + 10 秒兜底，新查看器接入和链路丢帧后排空即补整帧；静止画面不再空转占 CPU。",
-      "icon": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.6/icon.svg",
+      "changelog": "1.0.7：修复“控制中”状态失真：只认真正存活的远控会话，会话窗口关闭或会话结束后自动清掉顶部横幅与绿点，不再残留历史“控制中”；历史设备与附近设备在活动中直接显示可点击的“断开”。同时压降 CPU：移除逐帧 rayon 并行扫描/颜色转换，改为单线程块级检测，默认抓屏目标降到 45fps；同一动画场景远控 helper 峰值 CPU 从约 11% 降到约 2%，帧率基本不变。",
+      "icon": "https://raw.githubusercontent.com/My-Search/my-search-plugin-market/main/official-plugins/com.zhuangjie.lan-remote/1.0.7/icon.svg",
       "tags": [
         "远程控制",
         "局域网",
@@ -521,7 +521,7 @@
       ],
       "official": false,
       "publishedAt": "2026-12-01T15:00:41.409Z",
-      "updatedAt": "2026-12-02T04:01:46.176Z"
+      "updatedAt": "2026-12-02T05:58:09.802Z"
     },
     {
       "id": "com.my-search.mayelite",
@@ -555,7 +555,7 @@
   "integrity": {
     "algorithm": "ed25519",
     "keyId": "market-2026-01",
-    "signature": "49b2588410454fb57592c6b23ad4a159de80ddd2d57a90929144bcf20a9e8b201d467bc66e5b8107141da2b8ae379a47594c63ed24abfe038cadea1ab4dc0607",
-    "signedAt": "2026-12-02T04:21:47.370Z"
+    "signature": "539e1507da26a608fb0bf0c04a366458e8bcec0d80d282979829a919f5c4deb5d0b812f33c589b1e68e27beed20923a257a2a9161515da6ad5803b573d9e780d",
+    "signedAt": "2026-12-02T05:58:11.805Z"
   }
 }
