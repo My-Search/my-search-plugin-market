@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T19:17:17.085Z",
+  "generatedAt": "2026-12-20T22:26:39.523Z",
   "baseUrl": "https://github.com/My-Search/my-search-plugin-market/releases/download",
   "plugins": [
     {
@@ -555,7 +555,7 @@
   "integrity": {
     "algorithm": "ed25519",
     "keyId": "market-2026-01",
-    "signature": "f531c628dbfeaca544103dfc73593fc6abfc54204ddaf742c865d44706d28b66823aed17fe4eaabec57666d9b11b37ffd9cd37f1c19e117f5e95ed220508dc08",
-    "signedAt": "2026-12-20T19:17:17.090Z"
+    "signature": "6a3a98d92a2eac2dfb6bd382b5c36a30fd4ed38fe1a9f2dd567104a8c3492951cf7bdf615519dd1ecead00a6d46c2a5b65559221c7d45c06c43c53aef818ca07",
+    "signedAt": "2026-12-20T22:26:39.532Z"
   }
 }
